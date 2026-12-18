@@ -1,6 +1,6 @@
 {
   "name": "@stackline/karma-coverage",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "A Karma plugin. Generate code coverage.",
   "main": "lib/index.js",
   "scripts": {
@@ -38,7 +38,7 @@
     "chai": "4.5.0",
     "sinon": "22.1.0",
     "sinon-chai": "3.7.0",
-    "karma": "6.4.4",
+    "karma": "npm:@stackline/karma@2.0.0",
     "mocks": "0.0.15"
   },
   "engines": {
@@ -149,10 +149,12 @@
     "registry": "https://registry.npmjs.org"
   },
   "overrides": {
-    "glob@>=9 <14.0.3": "14.0.3",
+    "karma": "$karma",
     "mocha": {
-      "glob": "14.0.3",
-      "minimatch": "11.0.4"
-    }
+      "glob": "14.0.9",
+      "minimatch": "11.0.18"
+    },
+    "glob@>=9 <14.0.9": "14.0.9",
+    "minimatch@>=11.0.0 <12.0.0": "11.0.18"
   }
 }
