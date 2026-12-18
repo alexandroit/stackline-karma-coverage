@@ -10,7 +10,7 @@
   "license": "MIT",
   "dependencies": {},
   "devDependencies": {
-    "karma": "latest",
+    "karma": "npm:@stackline/karma@^2.0.0",
     "karma-mocha": "latest",
     "karma-coffee-preprocessor": "latest",
     "karma-firefox-launcher": "latest",
